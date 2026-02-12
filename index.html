@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cybersecurity Architect specializing in Zero Trust, Microsoft Defender, and Cloud Security. Based in Makassar, Indonesia.">
+    <meta name="keywords" content="cybersecurity, zero trust, microsoft defender, cloud security, network security">
+    <meta name="author" content="Nama Kamu">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dimas Tawaqqal - Cybersecurity Architect">
+    <meta property="og:description" content="Zero Trust | Microsoft Defender | Cloud Security Expert">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourportfolio.com">
+    
+    <title>Dimas Tawaqqal - Cybersecurity Architect</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0F172A',
+                            800: '#1E3A8A',
+                            700: '#1E40AF',
+                            600: '#1D4ED8',
+                        },
+                        teal: {
+                            500: '#0EA5E9',
+                            400: '#22D3EE',
+                            300: '#67E8F9',
+                        },
+                        slate: {
+                            50: '#F8FAFC',
+                            100: '#F1F5F9',
+                            200: '#E2E8F0',
+                            800: '#1E293B',
+                            900: '#0F172A',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Space Grotesk', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body antialiased">
+    
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 navbar-glass border-b border-slate-200/50 dark:border-slate-700/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <!-- Logo -->
+                <a href="#home" class="font-display font-bold text-xl text-navy-800 dark:text-teal-400">
+                    NK<span class="text-teal-500 dark:text-teal-300">.</span>Security
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#home" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">Skills</a>
+                    <a href="#projects" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">Projects</a>
+                    <a href="#experience" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">Experience</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors">Contact</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-4">
+                    <!-- Dark mode toggle -->
+                    <button id="themeToggle" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors" aria-label="Toggle dark mode">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    
+                    <!-- Mobile menu button -->
+                    <button id="menuBtn" class="lg:hidden p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Open menu">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed inset-y-0 right-0 w-72 bg-white dark:bg-slate-900 shadow-2xl z-50 p-6 lg:hidden">
+        <div class="flex justify-end mb-8">
+            <button id="closeMenu" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Close menu">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div class="flex flex-col gap-4">
+            <a href="#home" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800">Home</a>
+            <a href="#about" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800">About</a>
+            <a href="#skills" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800">Skills</a>
+            <a href="#projects" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800">Projects</a>
+            <a href="#experience" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800">Experience</a>
+            <a href="#contact" class="mobile-link text-lg font-medium text-slate-600 dark:text-slate-300 py-2">Contact</a>
+        </div>
+    </div>
+    <div id="overlay" class="fixed inset-0 bg-black/50 z-40 hidden lg:hidden"></div>
+    
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center relative pt-20">
+        <!-- Grid pattern -->
+        <div class="grid-pattern"></div>
+        
+        <!-- Floating particles -->
+        <div class="particle" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+        <div class="particle" style="top: 40%; left: 85%; animation-delay: 2s;"></div>
+        <div class="particle" style="top: 70%; left: 15%; animation-delay: 4s;"></div>
+        <div class="particle" style="top: 30%; left: 75%; animation-delay: 1s;"></div>
+        <div class="particle" style="top: 80%; left: 90%; animation-delay: 3s;"></div>
+        <div class="particle" style="top: 60%; left: 5%; animation-delay: 5s;"></div>
+        <div class="particle" style="top: 15%; left: 60%; animation-delay: 2.5s;"></div>
+        <div class="particle" style="top: 85%; left: 40%; animation-delay: 1.5s;"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <!-- Badge -->
+            <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-teal-300 text-sm font-medium mb-8">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                <span>Available for Security Projects</span>
+            </div>
+            
+            <!-- Main heading -->
+            <h1 class="reveal reveal-delay-1 font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 leading-tight">
+                Nama Kamu
+            </h1>
+            <h2 class="reveal reveal-delay-2 font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-teal-400 mb-6">
+                Cybersecurity Architect
+            </h2>
+            
+            <!-- Tagline with typing effect -->
+            <p class="reveal reveal-delay-3 text-lg sm:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
+                <span id="typingText" class="typing-text pr-1"></span>
+            </p>
+            
+            <!-- CTA Buttons -->
+            <div class="reveal reveal-delay-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="glow-btn group inline-flex items-center gap-2 px-8 py-4 bg-teal-500 hover:bg-teal-400 text-slate-900 font-semibold rounded-2xl transition-all">
+                    <span>Lihat Proyek</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <a href="#contact" class="group inline-flex items-center gap-2 px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded-2xl transition-all">
+                    <span>Hubungi Saya</span>
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                </a>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+                <a href="#about" class="text-white/50 hover:text-white transition-colors" aria-label="Scroll down">
+                    <i data-lucide="chevron-down" class="w-8 h-8"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="py-20 lg:py-32 bg-gradient-to-b from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <!-- Photo -->
+                <div class="reveal order-2 lg:order-1">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-24 h-24 bg-teal-500/20 rounded-3xl -z-10"></div>
+                        <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-navy-800/20 dark:bg-teal-500/10 rounded-3xl -z-10"></div>
+                        
+                        <div class="relative bg-white dark:bg-slate-800 rounded-3xl p-3 shadow-xl">
+                            <!-- GANTI URL FOTO DI SINI -->
+                            <img 
+                                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=face" 
+                                alt="Profile photo" 
+                                class="w-full aspect-[4/5] object-cover rounded-2xl"
+                            >
+                            <div class="absolute -bottom-3 -right-3 bg-white dark:bg-slate-800 rounded-2xl px-4 py-2 shadow-lg flex items-center gap-2">
+                                <span class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></span>
+                                <span class="text-sm font-medium text-slate-600 dark:text-slate-300">Open to Work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Content -->
+                <div class="order-1 lg:order-2">
+                    <span class="reveal inline-block text-teal-500 font-semibold text-sm tracking-wider uppercase mb-4">About Me</span>
+                    <h2 class="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
+                        Mengamankan infrastruktur digital dengan pendekatan modern
+                    </h2>
+                    <p class="reveal reveal-delay-2 text-lg text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+                        Spesialis <strong class="text-navy-800 dark:text-teal-400">Zero Trust models</strong>, 
+                        <strong class="text-navy-800 dark:text-teal-400">Microsoft Defender deployments</strong>, 
+                        network security, dan AI-driven threat hunting. Dengan pengalaman lebih dari 8 tahun di industri keamanan siber, 
+                        saya membantu organisasi melindungi aset digital mereka dari ancaman yang terus berkembang.
+                    </p>
+                    <p class="reveal reveal-delay-3 text-lg text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
+                        Berbasis di <strong class="text-navy-800 dark:text-teal-400">Makassar, Indonesia</strong>, 
+                        saya telah bekerja dengan klien dari berbagai industri termasuk keuangan, kesehatan, dan teknologi.
+                    </p>
+                    
+                    <!-- Stats -->
+                    <div class="reveal reveal-delay-4 grid grid-cols-3 gap-6">
+                        <div class="text-center p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm">
+                            <span class="block font-display text-3xl font-bold text-teal-500">8+</span>
+                            <span class="text-sm text-slate-500 dark:text-slate-400">Tahun Pengalaman</span>
+                        </div>
+                        <div class="text-center p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm">
+                            <span class="block font-display text-3xl font-bold text-teal-500">50+</span>
+                            <span class="text-sm text-slate-500 dark:text-slate-400">Proyek Selesai</span>
+                        </div>
+                        <div class="text-center p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm">
+                            <span class="block font-display text-3xl font-bold text-teal-500">30+</span>
+                            <span class="text-sm text-slate-500 dark:text-slate-400">Klien Puas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="py-20 lg:py-32 bg-white dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="reveal inline-block text-teal-500 font-semibold text-sm tracking-wider uppercase mb-4">Expertise</span>
+                <h2 class="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-4">
+                    Skills & Competencies
+                </h2>
+                <p class="reveal reveal-delay-2 text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
+                    Keahlian teknis yang telah diasah melalui proyek-proyek kompleks dan sertifikasi industri
+                </p>
+            </div>
+            
+            <!-- Skills Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Skill Card 1 -->
+                <div class="reveal card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="lock" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">Zero Trust Architecture</h3>
+                            <span class="text-sm text-teal-500">Expert</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Implementasi model keamanan Zero Trust untuk infrastruktur enterprise dan cloud environments.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill Card 2 -->
+                <div class="reveal reveal-delay-1 card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="shield" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">Microsoft Defender</h3>
+                            <span class="text-sm text-teal-500">Expert</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Deployment dan konfigurasi Microsoft Defender untuk endpoint, cloud, dan Office 365.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill Card 3 -->
+                <div class="reveal reveal-delay-2 card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="cloud" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">Cloud Security (Azure)</h3>
+                            <span class="text-sm text-teal-500">Advanced</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Keamanan cloud Azure, Sentinel SIEM, dan governance policies implementation.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill Card 4 -->
+                <div class="reveal card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="flame" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">Firewall Policies</h3>
+                            <span class="text-sm text-teal-500">Advanced</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Konfigurasi dan manajemen Fortinet, Palo Alto, dan Azure Firewall untuk network security.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill Card 5 -->
+                <div class="reveal reveal-delay-1 card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="brain" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">AI/ML Security</h3>
+                            <span class="text-sm text-teal-500">Advanced</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Python, MLflow, LangChain untuk AI-driven threat hunting dan security automation.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill Card 6 -->
+                <div class="reveal reveal-delay-2 card-hover bg-slate-50 dark:bg-slate-800 rounded-3xl p-6 border border-slate-100 dark:border-slate-700">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="activity" class="w-6 h-6 text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white">Incident Response</h3>
+                            <span class="text-sm text-teal-500">Expert</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Penanganan insiden keamanan, forensics, dan post-incident analysis untuk continuous improvement.</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div class="reveal mt-16 text-center">
+                <h3 class="font-display font-semibold text-xl text-slate-900 dark:text-white mb-6">Sertifikasi Profesional</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="px-4 py-2 bg-navy-800 dark:bg-teal-500/20 text-white dark:text-teal-400 rounded-xl text-sm font-medium">Microsoft SC-100</span>
+                    <span class="px-4 py-2 bg-navy-800 dark:bg-teal-500/20 text-white dark:text-teal-400 rounded-xl text-sm font-medium">Microsoft SC-200</span>
+                    <span class="px-4 py-2 bg-navy-800 dark:bg-teal-500/20 text-white dark:text-teal-400 rounded-xl text-sm font-medium">AZ-500</span>
+                    <span class="px-4 py-2 bg-navy-800 dark:bg-teal-500/20 text-white dark:text-teal-400 rounded-xl text-sm font-medium">CompTIA Security+</span>
+                    <span class="px-4 py-2 bg-navy-800 dark:bg-teal-500/20 text-white dark:text-teal-400 rounded-xl text-sm font-medium">CISSP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="py-20 lg:py-32 bg-gradient-to-b from-slate-100 to-slate-50 dark:from-slate-800 dark:to-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="reveal inline-block text-teal-500 font-semibold text-sm tracking-wider uppercase mb-4">Portfolio</span>
+                <h2 class="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-4">
+                    Featured Projects
+                </h2>
+                <p class="reveal reveal-delay-2 text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
+                    Proyek-proyek terpilih yang menunjukkan keahlian dalam implementasi keamanan siber
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project Card 1 -->
+                <div class="reveal project-card group">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop" alt="Zero Trust Implementation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="font-display font-bold text-xl text-white mb-2">Zero Trust Implementation at Litware Inc.</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                Implementasi arsitektur Zero Trust menyeluruh untuk perusahaan teknologi dengan 500+ karyawan.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Azure AD</span>
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Conditional Access</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="flex items-center gap-2 text-teal-500 hover:text-teal-600 font-medium text-sm transition-colors">
+                                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                                    <span>Case Study</span>
+                                </a>
+                                <a href="#" class="flex items-center gap-2 text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 font-medium text-sm transition-colors">
+                                    <i data-lucide="github" class="w-4 h-4"></i>
+                                    <span>Documentation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Card 2 -->
+                <div class="reveal reveal-delay-1 project-card group">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=400&fit=crop" alt="Ransomware Recovery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="font-display font-bold text-xl text-white mb-2">Ransomware Recovery - Fabrikam</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                Pemulihan pasca serangan ransomware untuk manufaktur besar, termasuk forensics analysis.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Incident Response</span>
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Microsoft Sentinel</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="flex items-center gap-2 text-teal-500 hover:text-teal-600 font-medium text-sm transition-colors">
+                                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                                    <span>Case Study</span>
+                                </a>
+                                <a href="#" class="flex items-center gap-2 text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 font-medium text-sm transition-colors">
+                                    <i data-lucide="file-text" class="w-4 h-4"></i>
+                                    <span>Report</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="reveal project-card group">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&h=400&fit=crop" alt="AI Threat Hunting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="font-display font-bold text-xl text-white mb-2">AI Agent Workflow untuk Threat Hunting</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                Pengembangan sistem AI-powered threat hunting menggunakan LangChain dan Python.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Python</span>
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">LangChain</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="flex items-center gap-2 text-teal-500 hover:text-teal-600 font-medium text-sm transition-colors">
+                                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                                    <span>Live Demo</span>
+                                </a>
+                                <a href="#" class="flex items-center gap-2 text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 font-medium text-sm transition-colors">
+                                    <i data-lucide="github" class="w-4 h-4"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Card 4 -->
+                <div class="reveal reveal-delay-1 project-card group">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop" alt="Cloud Security Assessment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <h3 class="font-display font-bold text-xl text-white mb-2">Cloud Security Assessment Tool</h3>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                Tools otomatis untuk security assessment infrastruktur cloud Azure.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">Azure CLI</span>
+                                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-lg text-xs font-medium">PowerShell</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="flex items-center gap-2 text-teal-500 hover:text-teal-600 font-medium text-sm transition-colors">
+                                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                                    <span>Demo</span>
+                                </a>
+                                <a href="#" class="flex items-center gap-2 text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 font-medium text-sm transition-colors">
+                                    <i data-lucide="github" class="w-4 h-4"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="py-20 lg:py-32 bg-white dark:bg-slate-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="reveal inline-block text-teal-500 font-semibold text-sm tracking-wider uppercase mb-4">Career</span>
+                <h2 class="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-4">
+                    Professional Experience
+                </h2>
+                <p class="reveal reveal-delay-2 text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
+                    Perjalanan karir dalam mengamankan infrastruktur digital
+                </p>
+            </div>
+            
+            <div class="relative pl-8 border-l-2 border-slate-200 dark:border-slate-700">
+                <!-- Experience 1 -->
+                <div class="reveal timeline-item relative pb-12">
+                    <div class="timeline-line"></div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-6 ml-4">
+                        <div class="flex flex-wrap items-center gap-4 mb-3">
+                            <span class="px-3 py-1 bg-teal-500/10 text-teal-500 rounded-lg text-sm font-medium">2021 - Present</span>
+                            <span class="text-slate-500 dark:text-slate-400 text-sm">Makassar, Indonesia</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mb-1">Senior Security Architect</h3>
+                        <p class="text-teal-500 font-medium mb-4">Contoso Ltd.</p>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Deployed Microsoft Defender for Cloud across 50+ Azure resources</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Memimpin tim dalam implementasi Zero Trust architecture</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Mengurangi security incidents sebesar 75%</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Experience 2 -->
+                <div class="reveal reveal-delay-1 timeline-item relative pb-12">
+                    <div class="timeline-line"></div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-6 ml-4">
+                        <div class="flex flex-wrap items-center gap-4 mb-3">
+                            <span class="px-3 py-1 bg-teal-500/10 text-teal-500 rounded-lg text-sm font-medium">2018 - 2021</span>
+                            <span class="text-slate-500 dark:text-slate-400 text-sm">Jakarta, Indonesia</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mb-1">Cloud Security Engineer</h3>
+                        <p class="text-teal-500 font-medium mb-4">Wingtip Toys</p>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Mengelola keamanan infrastruktur hybrid Azure</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Implementasi Azure Sentinel SIEM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Experience 3 -->
+                <div class="reveal reveal-delay-2 timeline-item relative">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-6 ml-4">
+                        <div class="flex flex-wrap items-center gap-4 mb-3">
+                            <span class="px-3 py-1 bg-teal-500/10 text-teal-500 rounded-lg text-sm font-medium">2016 - 2018</span>
+                            <span class="text-slate-500 dark:text-slate-400 text-sm">Surabaya, Indonesia</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mb-1">Network Security Analyst</h3>
+                        <p class="text-teal-500 font-medium mb-4">Fourth Coffee</p>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Konfigurasi dan monitoring firewall Fortinet</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 flex-shrink-0 mt-0.5"></i>
+                                <span>Implementasi VPN dan secure remote access</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 lg:py-32 bg-gradient-to-b from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="reveal inline-block text-teal-500 font-semibold text-sm tracking-wider uppercase mb-4">Contact</span>
+                <h2 class="reveal reveal-delay-1 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-4">
+                    Mari Berkolaborasi
+                </h2>
+                <p class="reveal reveal-delay-2 text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
+                    Tertarik untuk bekerja sama atau punya pertanyaan? Jangan ragu untuk menghubungi saya.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="reveal">
+                    <form id="contactForm" class="bg-white dark:bg-slate-800 rounded-3xl p-8 shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Email</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Pesan</label>
+                                <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent transition-all resize-none" placeholder="Ceritakan kebutuhan proyek Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="glow-btn w-full py-4 bg-navy-800 hover:bg-navy-700 dark:bg-teal-500 dark:hover:bg-teal-400 text-white dark:text-slate-900 font-semibold rounded-xl transition-all flex items-center justify-center gap-2">
+                                <span>Kirim Pesan</span>
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="reveal reveal-delay-1 space-y-8">
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6 text-teal-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white mb-1">Lokasi</h3>
+                                <p class="text-slate-600 dark:text-slate-400">Makassar, Sulawesi Selatan, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow-lg border border-slate-100 dark:border-slate-700">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-navy-800 dark:bg-teal-500/20 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="mail" class="w-6 h-6 text-teal-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white mb-1">Email</h3>
+                                <a href="mailto:nama@email.com" class="text-teal-500 hover:text-teal-600 transition-colors">nama@email.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow-lg border border-slate-100 dark:border-slate-700">
+                        <h3 class="font-display font-semibold text-lg text-slate-900 dark:text-white mb-4">Social Media</h3>
+                        <div class="flex gap-4">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-2xl flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-navy-800 hover:text-white dark:hover:bg-teal-500 dark:hover:text-slate-900 transition-all" aria-label="LinkedIn">
+                                <i data-lucide="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-2xl flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-navy-800 hover:text-white dark:hover:bg-teal-500 dark:hover:text-slate-900 transition-all" aria-label="GitHub">
+                                <i data-lucide="github" class="w-5 h-5"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-2xl flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-navy-800 hover:text-white dark:hover:bg-teal-500 dark:hover:text-slate-900 transition-all" aria-label="Twitter">
+                                <i data-lucide="twitter" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-100 dark:border-slate-700">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127638.29947389025!2d119.3832873!3d-5.1476649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbee30f5d6a09d7%3A0x1023d7e0b97f1fbd!2sMakassar%2C%20Kota%20Makassar%2C%20Sulawesi%20Selatan!5e0!3m2!1sid!2sid!4v1699999999999!5m2!1sid!2sid" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Location Map"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-navy-900 dark:bg-slate-950 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <a href="#home" class="font-display font-bold text-xl text-white mb-2 inline-block">
+                        NK<span class="text-teal-400">.</span>Security
+                    </a>
+                    <p class="text-slate-400 text-sm">Securing your digital future with Zero Trust principles.</p>
+                </div>
+                <div class="text-slate-400 text-sm">
+                    © 2024 Nama Kamu. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 bg-green-500 text-white px-6 py-4 rounded-2xl shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-3">
+        <i data-lucide="check-circle" class="w-5 h-5"></i>
+        <span>Pesan berhasil dikirim!</span>
+    </div>
+    
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
